@@ -1,0 +1,11 @@
+.authGrid {
+  display: grid;
+  gap: var(--space-4);
+  grid-template-columns: minmax(280px, 0.82fr) minmax(280px, 1fr);
+}
+
+@media (max-width: 820px) {
+  .authGrid {
+    grid-template-columns: 1fr;
+  }
+}

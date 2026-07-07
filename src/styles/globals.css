@@ -1,0 +1,50 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--color-bg);
+  scroll-behavior: smooth;
+}
+
+body {
+  background:
+    radial-gradient(circle at top left, rgba(109, 93, 252, 0.18), transparent 34rem),
+    radial-gradient(circle at top right, rgba(0, 184, 148, 0.15), transparent 30rem),
+    linear-gradient(180deg, var(--color-bg), var(--color-bg-alt));
+  color: var(--color-text);
+  font-family: var(--font-family-base);
+  margin: 0;
+  min-height: 100vh;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+main {
+  min-height: 70vh;
+}
+
+.app-shell {
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: rgba(109, 93, 252, 0.24);
+}
+
+:focus-visible {
+  outline: 3px solid color-mix(in srgb, var(--brand-primary) 72%, white);
+  outline-offset: 3px;
+}

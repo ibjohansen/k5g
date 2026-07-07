@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 900" role="img" aria-label="Illustrasjon av hus">
+  <defs>
+    <linearGradient id="sky" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#dfefff"/>
+      <stop offset="1" stop-color="#fff7ed"/>
+    </linearGradient>
+    <linearGradient id="roof" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#6d5dfc"/>
+      <stop offset="1" stop-color="#00b894"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="30" stdDeviation="28" flood-color="#111827" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+  <rect width="1400" height="900" fill="url(#sky)"/>
+  <circle cx="1180" cy="150" r="92" fill="#fff7ad" opacity="0.85"/>
+  <path d="M0 708c150-42 315-56 493-32s348 14 505-30c150-42 282-46 402-12v266H0z" fill="#d7f0da"/>
+  <g filter="url(#shadow)">
+    <path d="M270 560 700 265l430 295v188H270z" fill="#ffffff" opacity="0.95"/>
+    <path d="M220 570 700 235l480 335-58 84-422-291-422 291z" fill="url(#roof)"/>
+    <rect x="382" y="555" width="152" height="124" rx="18" fill="#dfefff"/>
+    <rect x="866" y="555" width="152" height="124" rx="18" fill="#dfefff"/>
+    <rect x="612" y="552" width="176" height="196" rx="26" fill="#201b45" opacity="0.82"/>
+    <circle cx="744" cy="654" r="7" fill="#fff"/>
+    <rect x="402" y="575" width="112" height="84" rx="12" fill="#fff" opacity="0.65"/>
+    <rect x="886" y="575" width="112" height="84" rx="12" fill="#fff" opacity="0.65"/>
+  </g>
+  <text x="700" y="830" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="34" fill="#344054">Bytt ut dette med bilde av huset</text>
+</svg>

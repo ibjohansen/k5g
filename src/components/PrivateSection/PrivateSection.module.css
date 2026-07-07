@@ -1,0 +1,42 @@
+.locked,
+.privateContent {
+  align-items: flex-start;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-2xl);
+  display: flex;
+  gap: var(--space-4);
+  padding: var(--space-5);
+}
+
+.locked {
+  background: color-mix(in srgb, var(--color-surface-strong) 86%, #fff4d6);
+}
+
+.privateContent {
+  background: color-mix(in srgb, var(--color-surface-strong) 78%, #e8fff2);
+}
+
+.locked span,
+.privateContent span {
+  align-items: center;
+  background: white;
+  border-radius: 18px;
+  display: inline-flex;
+  flex: 0 0 auto;
+  font-size: 1.35rem;
+  height: 48px;
+  justify-content: center;
+  width: 48px;
+}
+
+.locked h3,
+.privateContent h3 {
+  margin: 0 0 var(--space-2);
+}
+
+.locked p,
+.privateContent p {
+  color: var(--color-muted);
+  line-height: 1.6;
+  margin: 0;
+}

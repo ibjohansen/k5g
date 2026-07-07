@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#f7f4ef"/>
+      <stop offset="1" stop-color="#dfefff"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#6d5dfc"/>
+      <stop offset="1" stop-color="#00b894"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1050" cy="80" r="230" fill="#ffffff" opacity="0.6"/>
+  <circle cx="120" cy="560" r="240" fill="#ffffff" opacity="0.5"/>
+  <rect x="110" y="112" width="980" height="406" rx="48" fill="#ffffff" opacity="0.72"/>
+  <path d="M247 365 600 158l353 207v99H247z" fill="url(#accent)" opacity="0.95"/>
+  <rect x="420" y="340" width="360" height="124" rx="20" fill="#201b45" opacity="0.78"/>
+  <text x="600" y="407" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="56" font-weight="800" fill="#fff">K5G.no</text>
+  <text x="600" y="462" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="26" fill="#f8fafc">Kirkehaugsveien 5G · Oslo</text>
+</svg>
