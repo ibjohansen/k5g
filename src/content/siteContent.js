@@ -10,7 +10,8 @@ export const siteContent = {
   },
   contactEmail: 'post@k5g.no',
   residents: ['Ib', 'Stine', 'Sofie', 'Kokos'],
-  houseImage: '/images/house-placeholder.svg',
+  // houseImage: '/images/house-placeholder.svg',
+  houseImage: '/images/fasadekveld2.jpg',
   intro:
     'Velkommen til K5G. Dette er en liten digital inngang til huset vårt, med åpen informasjon og etter hvert egne sider med innlogget innhold.',
 };

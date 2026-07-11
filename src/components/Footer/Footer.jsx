@@ -7,7 +7,7 @@ export function Footer() {
   return (
     <footer className={styles.footer}>
       <p>
-        © {year} {siteContent.domain}. Laget for GitHub Pages, React og Vite.
+        © {year} {siteContent.domain}.
       </p>
       <a href={`mailto:${siteContent.contactEmail}`}>{siteContent.contactEmail}</a>
     </footer>
